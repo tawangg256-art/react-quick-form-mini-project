@@ -1,6 +1,14 @@
+import { movies } from '../constants/movies.js'
 import Button from './Button.jsx'
+import RadioGroup from './RadioGroup.jsx'
 import TextAreaField from './TextAreaField.jsx'
 import TextField from './TextField.jsx'
+
+const movieOptions = movies.map(({ title, year, director }) => ({
+  value: title,
+  label: `${title} (${year})`,
+  description: `Director: ${director}`,
+}))
 
 export default function SurveyForm({ values, onChange, onReset }) {
   return (
@@ -24,6 +32,14 @@ export default function SurveyForm({ values, onChange, onReset }) {
         required
         placeholder="example@email.com"
         value={values.email}
+        onChange={onChange}
+      />
+      <RadioGroup
+        legend="เลือกหนังที่คุณชอบ"
+        name="selectedMovie"
+        required
+        options={movieOptions}
+        selectedValue={values.selectedMovie}
         onChange={onChange}
       />
       <TextAreaField
