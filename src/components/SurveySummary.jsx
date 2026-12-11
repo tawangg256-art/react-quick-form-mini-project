@@ -24,7 +24,10 @@ export default function SurveySummary({ values, onRestart }) {
           ))}
         </dl>
       </div>
-      <Button onClick={onRestart}>ทำแบบสำรวจใหม่</Button>
+      <Button onClick={onRestart}>
+        <Icon name="reset" />
+        ทำแบบสำรวจใหม่
+      </Button>
     </div>
   )
 }
