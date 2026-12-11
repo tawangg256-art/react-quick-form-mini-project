@@ -3,12 +3,19 @@ import SurveyForm from './components/SurveyForm.jsx'
 import { useSurveyForm } from './hooks/useSurveyForm.js'
 
 export default function App() {
-  const { values, handleChange, resetForm } = useSurveyForm()
+  const { values, errors, handleChange, handleSubmit, resetForm } =
+    useSurveyForm()
 
   return (
     <main className="app">
       <SurveyCard title="Movie Survey">
-        <SurveyForm values={values} onChange={handleChange} onReset={resetForm} />
+        <SurveyForm
+          values={values}
+          errors={errors}
+          onChange={handleChange}
+          onSubmit={handleSubmit}
+          onReset={resetForm}
+        />
       </SurveyCard>
     </main>
   )
