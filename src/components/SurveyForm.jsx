@@ -19,7 +19,7 @@ export default function SurveyForm({
   onReset,
 }) {
   return (
-    <form className="survey-form" noValidate onSubmit={onSubmit}>
+    <form noValidate onSubmit={onSubmit}>
       <TextField
         label="ชื่อ"
         name="name"
@@ -56,7 +56,7 @@ export default function SurveyForm({
         value={values.comment}
         onChange={onChange}
       />
-      <div className="survey-form__actions">
+      <div className="-mx-5 flex justify-between gap-3 border-t border-neutral-200 px-5 pt-5">
         <Button variant="secondary" onClick={onReset}>
           <Icon name="reset" />
           รีเซ็ต

@@ -12,13 +12,13 @@ export default function SurveySummary({ values, onRestart }) {
   ].filter((item) => item.value)
 
   return (
-    <div className="survey-summary">
-      <div className="survey-summary__panel">
-        <h2 className="survey-summary__title">
+    <div className="grid gap-6">
+      <div className="rounded-lg border border-green-200 bg-green-50 p-4">
+        <h2 className="mb-4 flex items-center gap-2 text-lg font-bold text-green-800">
           <Icon name="check" />
           ส่งแบบสำรวจสำเร็จ!
         </h2>
-        <dl className="survey-summary__list">
+        <dl className="grid gap-3 text-sm">
           {summaryItems.map((item) => (
             <SummaryItem key={item.label} {...item} />
           ))}
