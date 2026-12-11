@@ -1,4 +1,5 @@
 import FormField from './FormField.jsx'
+import { FIELD_CONTROL } from '../styles/classNames.js'
 
 export default function TextField({
   label,
@@ -11,7 +12,7 @@ export default function TextField({
   return (
     <FormField id={name} label={label} required={required} error={error}>
       <input
-        className="field__control"
+        className={FIELD_CONTROL}
         id={name}
         name={name}
         type={type}

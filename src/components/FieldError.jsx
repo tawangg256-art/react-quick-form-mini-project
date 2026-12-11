@@ -2,7 +2,7 @@ export default function FieldError({ id, message }) {
   if (!message) return null
 
   return (
-    <p className="field__error" id={id} role="alert">
+    <p className="mt-2 text-sm text-red-500" id={id} role="alert">
       {message}
     </p>
   )

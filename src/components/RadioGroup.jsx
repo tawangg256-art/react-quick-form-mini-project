@@ -1,5 +1,6 @@
 import FieldCaption from './FieldCaption.jsx'
 import FieldError from './FieldError.jsx'
+import { FIELD_LABEL, FOCUS_RING } from '../styles/classNames.js'
 
 export default function RadioGroup({
   legend,
@@ -12,17 +13,17 @@ export default function RadioGroup({
 }) {
   return (
     <fieldset
-      className={`field radio-group${error ? ' radio-group--invalid' : ''}`}
+      className="mb-6"
       aria-describedby={error ? `${name}-error` : undefined}
     >
-      <legend className="field__label">
+      <legend className={FIELD_LABEL}>
         <FieldCaption label={legend} required={required} />
       </legend>
-      <div className="radio-group__options">
+      <div className={`grid gap-3 rounded-md border ${error ? 'border-red-500 p-3' : 'border-transparent'}`}>
         {options.map((option) => (
-          <label className="radio-group__option" key={option.value}>
+          <label className="flex cursor-pointer gap-2 rounded-md p-2 transition-colors hover:bg-slate-100" key={option.value}>
             <input
-              className="radio-group__input"
+              className={`mt-0.5 size-4 accent-purple-700 ${FOCUS_RING}`}
               type="radio"
               name={name}
               value={option.value}
@@ -30,9 +31,9 @@ export default function RadioGroup({
               required={required}
               onChange={onChange}
             />
-            <span className="radio-group__text">
-              <span className="radio-group__label">{option.label}</span>
-              <span className="radio-group__description">
+            <span className="grid gap-1 text-sm">
+              <span className="font-semibold">{option.label}</span>
+              <span className="text-neutral-500">
                 {option.description}
               </span>
             </span>

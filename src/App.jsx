@@ -14,7 +14,7 @@ export default function App() {
   } = useSurveyForm()
 
   return (
-    <main className="app">
+    <main className="flex min-h-screen items-start justify-center bg-linear-to-br from-slate-100 to-slate-200 px-4 py-5 text-neutral-950">
       <SurveyCard title="Movie Survey">
         {isSubmitted ? (
           <SurveySummary values={values} onRestart={resetForm} />

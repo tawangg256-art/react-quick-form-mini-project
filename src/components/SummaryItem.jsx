@@ -1,8 +1,8 @@
 export default function SummaryItem({ label, value }) {
   return (
-    <div className="survey-summary__item">
-      <dt className="survey-summary__label">{label}:</dt>
-      <dd className="survey-summary__value">{value}</dd>
+    <div className="grid grid-cols-3 gap-1">
+      <dt className="font-semibold text-neutral-500">{label}:</dt>
+      <dd className="col-span-2 whitespace-pre-wrap wrap-anywhere">{value}</dd>
     </div>
   )
 }
