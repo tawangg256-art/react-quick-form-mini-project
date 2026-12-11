@@ -3,7 +3,7 @@ export default function FieldCaption({ label, required = false }) {
     <>
       {label}
       {required && (
-        <span className="field__required" aria-hidden="true">
+        <span className="text-red-500" aria-hidden="true">
           {' '}
           *
         </span>

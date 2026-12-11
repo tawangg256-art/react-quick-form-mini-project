@@ -8,7 +8,7 @@ const ICON_PATHS = {
 export default function Icon({ name }) {
   return (
     <svg
-      className="icon"
+      className="size-[1.1em] shrink-0"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"

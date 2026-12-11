@@ -1,6 +1,6 @@
 # Movie Survey
 
-แบบสำรวจหนังที่ชอบ สร้างด้วย React และ Vite
+แบบสำรวจหนังที่ชอบ สร้างด้วย React, Vite และ Tailwind CSS
 
 ## การใช้งาน
 
@@ -19,7 +19,7 @@ npm run dev
 | `src/hooks/` | state และ logic ของฟอร์ม |
 | `src/utils/` | การตรวจสอบข้อมูล (ไม่เกี่ยวกับ React) |
 | `src/constants/` | รายการหนังและค่าเริ่มต้น |
-| `src/styles/` | CSS ของแบบสำรวจ |
+| `src/styles/` | Tailwind class ที่ใช้ร่วมกันหลาย component |
 
 ## การจัดการ Branch
 
