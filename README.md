@@ -1,16 +1,26 @@
-# React + Vite
+# Movie Survey
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+แบบสำรวจหนังที่ชอบ สร้างด้วย React และ Vite
 
-Currently, two official plugins are available:
+## การใช้งาน
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+คำสั่งอื่น: `npm run build`, `npm run lint`, `npm run preview`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## โครงสร้างโค้ด
 
-## Expanding the Oxlint configuration
+| โฟลเดอร์ | หน้าที่ |
+|---|---|
+| `src/components/` | UI components |
+| `src/hooks/` | state และ logic ของฟอร์ม |
+| `src/utils/` | การตรวจสอบข้อมูล (ไม่เกี่ยวกับ React) |
+| `src/constants/` | รายการหนังและค่าเริ่มต้น |
+| `src/styles/` | CSS ของแบบสำรวจ |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## การจัดการ Branch
+
+`feature/<name>` → `dev` (ทดสอบ) → `main` (พร้อมใช้งาน)

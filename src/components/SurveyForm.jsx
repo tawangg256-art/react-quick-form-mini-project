@@ -1,5 +1,6 @@
 import { movies } from '../constants/movies.js'
 import Button from './Button.jsx'
+import Icon from './Icon.jsx'
 import RadioGroup from './RadioGroup.jsx'
 import TextAreaField from './TextAreaField.jsx'
 import TextField from './TextField.jsx'
@@ -57,9 +58,13 @@ export default function SurveyForm({
       />
       <div className="survey-form__actions">
         <Button variant="secondary" onClick={onReset}>
+          <Icon name="reset" />
           รีเซ็ต
         </Button>
-        <Button type="submit">ส่งแบบสำรวจ</Button>
+        <Button type="submit">
+          <Icon name="send" />
+          ส่งแบบสำรวจ
+        </Button>
       </div>
     </form>
   )

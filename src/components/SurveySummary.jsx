@@ -1,4 +1,5 @@
 import Button from './Button.jsx'
+import Icon from './Icon.jsx'
 import SummaryItem from './SummaryItem.jsx'
 
 export default function SurveySummary({ values, onRestart }) {
@@ -13,7 +14,10 @@ export default function SurveySummary({ values, onRestart }) {
   return (
     <div className="survey-summary">
       <div className="survey-summary__panel">
-        <h2 className="survey-summary__title">ส่งแบบสำรวจสำเร็จ!</h2>
+        <h2 className="survey-summary__title">
+          <Icon name="check" />
+          ส่งแบบสำรวจสำเร็จ!
+        </h2>
         <dl className="survey-summary__list">
           {summaryItems.map((item) => (
             <SummaryItem key={item.label} {...item} />
