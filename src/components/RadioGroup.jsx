@@ -1,4 +1,5 @@
 import FieldCaption from './FieldCaption.jsx'
+import FieldError from './FieldError.jsx'
 
 export default function RadioGroup({
   legend,
@@ -6,10 +7,14 @@ export default function RadioGroup({
   options,
   selectedValue,
   required,
+  error,
   onChange,
 }) {
   return (
-    <fieldset className="field radio-group">
+    <fieldset
+      className={`field radio-group${error ? ' radio-group--invalid' : ''}`}
+      aria-describedby={error ? `${name}-error` : undefined}
+    >
       <legend className="field__label">
         <FieldCaption label={legend} required={required} />
       </legend>
@@ -32,6 +37,7 @@ export default function RadioGroup({
           </span>
         </label>
       ))}
+      <FieldError id={`${name}-error`} message={error} />
     </fieldset>
   )
 }

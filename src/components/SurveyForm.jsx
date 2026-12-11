@@ -10,19 +10,22 @@ const movieOptions = movies.map(({ title, year, director }) => ({
   description: `Director: ${director}`,
 }))
 
-export default function SurveyForm({ values, onChange, onReset }) {
+export default function SurveyForm({
+  values,
+  errors,
+  onChange,
+  onSubmit,
+  onReset,
+}) {
   return (
-    <form
-      className="survey-form"
-      noValidate
-      onSubmit={(event) => event.preventDefault()}
-    >
+    <form className="survey-form" noValidate onSubmit={onSubmit}>
       <TextField
         label="ชื่อ"
         name="name"
         required
         placeholder="กรุณากรอกชื่อของคุณ"
         value={values.name}
+        error={errors.name}
         onChange={onChange}
       />
       <TextField
@@ -32,6 +35,7 @@ export default function SurveyForm({ values, onChange, onReset }) {
         required
         placeholder="example@email.com"
         value={values.email}
+        error={errors.email}
         onChange={onChange}
       />
       <RadioGroup
@@ -40,6 +44,7 @@ export default function SurveyForm({ values, onChange, onReset }) {
         required
         options={movieOptions}
         selectedValue={values.selectedMovie}
+        error={errors.selectedMovie}
         onChange={onChange}
       />
       <TextAreaField
